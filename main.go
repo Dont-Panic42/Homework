@@ -9,17 +9,21 @@ func main() {
 	fmt.Println(EURtoRUB)
 }
 
-func currency() {
-	var originalCurrency float64
-	fmt.Scan(&originalCurrency)
+func currency() (float64, string, string) {
+	var quantity float64
+	fmt.Print("Введите сумму: ")
+	fmt.Scan(&quantity)
 
-	var targetCurrency float64
-	fmt.Scan(&targetCurrency)
+	var from string
+	fmt.Print("Введите исходную валюту: ")
+	fmt.Scan(&from)
+
+	var to string
+	fmt.Print("Введите целевую валюту: ")
+	fmt.Scan(&to)
+	return quantity, from, to
 }
 
-func calculation() {
-	var quantity float64
-	fmt.Scan(&quantity)
-	currency()
+func calculation(quantity float64, from string, to string) {
 
 }
